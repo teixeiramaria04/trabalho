@@ -1,0 +1,69 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #00c3ff 0%, #ffff1c 100%);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h2 {
+    margin-top: 40px;
+    color: #333;
+    font-size: 2rem;
+    letter-spacing: 1px;
+}
+
+fieldset {
+    margin-top: 20px;
+    border: none;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    padding: 25px 30px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.85);
+    width: 320px;
+    max-width: 90vw;
+}
+
+label {
+    font-weight: 500;
+    color: #222;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 8px 10px;
+    margin: 6px 0 16px 0;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-size: 1rem;
+    box-sizing: border-box;
+    transition: border-color 0.2s;
+}
+
+input:focus {
+    border-color: #0077ff;
+    outline: none;
+}
+
+button {
+    color: white;
+    background: linear-gradient(90deg, #0077ff 0%, #00c3ff 100%);
+    border: none;
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.10);
+    transition: background 0.2s, color 0.2s;
+}
+
+button:hover {
+    background: linear-gradient(90deg, #0055aa 0%, #00aaff 100%);
+    color: #ffff1c;
+}

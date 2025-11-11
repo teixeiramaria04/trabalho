@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Bem-vindo!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Bem-vindo ao sistema!</h2>
+    <fieldset>
+        <p id="mensagemUsuario"></p>
+        <button id="quiz">Quiz</button>
+        <button id="sair">Sair</button>
+    </fieldset>
+    <script>
+        // Exibe o nome do usuário logado   
+        const mensagem = document.getElementById("mensagemUsuario");
+        const usuario = JSON.parse(localStorage.getItem("usuariologado"));
+        if (usuario && usuario.nome) {
+            mensagem.textContent = `Olá, ${usuario.nome}!`;
+        } else {
+            mensagem.textContent = "Olá!";
+        }
+    </script>
+    <script src="scripit.js"></script> 
+</body>
+</html>
